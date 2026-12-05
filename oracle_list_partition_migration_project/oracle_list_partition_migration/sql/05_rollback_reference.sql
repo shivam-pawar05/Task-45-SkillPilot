@@ -1,0 +1,7 @@
+-- Rollback reference only. Review actual names and post-cutover writes first.
+-- If no new writes have occurred since cutover:
+-- RENAME customer_orders TO customer_orders_failed;
+-- RENAME customer_orders_old TO customer_orders;
+--
+-- If writes occurred after cutover, reconcile/capture them before rollback.
+-- Do not drop old or new tables until approval and rollback-window closure.
